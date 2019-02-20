@@ -56,7 +56,8 @@ Part 2:
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.39.31%20PM.png)
 
 Part 3:
-![](
+![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.39.38%20PM.png)
+
 
 ### Discussion
 
