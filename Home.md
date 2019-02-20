@@ -52,3 +52,6 @@ The same steps as part 1 were used to determine the saturation point.
 
 
 ### Discussion
+
+**image for part 4 breadboard**
+![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_1456.jpeg)
