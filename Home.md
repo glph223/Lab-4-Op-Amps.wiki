@@ -30,9 +30,8 @@ The same steps as part 1 were used to determine the saturation point.
 
 
 ### Part 3: 
-A mhigh gain inverting amplifier circuit was constructed as follows: 
-(insert Circuit 3 picture here)
-_figure 3_
+A high gain inverting amplifier circuit was constructed as follows: 
+![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_7139.jpg)_figure 3_
 
 The same steps as part 1 were used to determine the saturation point. 
 
