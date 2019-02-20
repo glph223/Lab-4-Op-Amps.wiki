@@ -3,14 +3,15 @@
 ## By: Greta Phillips, Alyssa Kelly, Collin O'Donnell
 
 ### Summary
-
+The goal of this lab was to apply theoretical knowledge of operational amplifiers to construct basic amplifier and signal dependent circuits. Knowledge was further extended to discover the limitations and characteristics of each of the operational amplifiers. Op Amps were created using an 8 pin DIP op amp chip, and when building each operational amplifier, a voltage divider resistor circuit was included to provide an additional adjustable variable of the input voltage of the circuit. 
 
 ### Materials
 * several different sizes of resistors
 * wires
 * breadboard
-* simulation software
-* voltage probes
+* 8 Pin DIP op amp chip
+* Fluke digital multi-meter voltage probes
+* DC Power supply
 
 ### Assembly Procedures
 
