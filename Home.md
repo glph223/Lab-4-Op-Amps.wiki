@@ -10,27 +10,33 @@ The goal of this lab was to apply theoretical knowledge of operational amplifier
 * wires
 * breadboard
 * 8 Pin DIP op amp chip
-* Fluke digital multi-meter voltage probes
-* DC Power supply
+* voltage probes
 
 ### Assembly Procedures
 
 #### Part 1:
-The circuit for resistors in series was assembled in PartSim and on a breadboard as shown in figure 1 and 2.
-<img src="https://github.com/glph223/Lab-3-Circuit-Analysis/blob/master/IMG_0085.jpg" width="400" >
+A unity gain inverting amplifier circuit was constructed as follows: 
+(insert Circuit 1 picture here)
 _figure 1_
 
-<img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/IMG_7118.jpg" width="400" >
-_figure 2_
+The voltage divider was driven with a positive voltage supply, and the potentiometer was adjusted, while both the Vin and Vout side of the operational amplifier were connected to voltage probes, to determine the saturation point of the given circuit.
+
+
 
 #### Part 2:
-The circuit for resistors in parallel was assembled in PartSim and on a breadboard as shown in figure 3 and 4.
+A moderate gain inverting amplifier circuit was constructed as follows: 
+(insert Circuit 2 picture here)
+_figure 2_
 
-<img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/master/IMG_0086.jpg" width="600" >
+The same steps as part 1 were used to determine the saturation point. 
+
+
+### Part 3: 
+A mhigh gain inverting amplifier circuit was constructed as follows: 
+(insert Circuit 3 picture here)
 _figure 3_
 
-<img src="https://raw.githubusercontent.com/glph223/Lab-3-Circuit-Analysis/760c3f92029daf23653e28a94c4f63dc1f7b32f2/IMG_7119.jpg" width="500" >
-_figure 4_
+The same steps as part 1 were used to determine the saturation point. 
 
 ### Test Equipment
 * Global Specialties Model 1301A D.C. Power Supply
