@@ -16,7 +16,7 @@ The goal of this lab was to apply theoretical knowledge of operational amplifier
 
 #### Part 1:
 A unity gain inverting amplifier circuit was constructed as follows: 
-![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_7137.jpg)_figure 1_
+![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_7138.jpg)_figure 1_
 
 The voltage divider was driven with a positive voltage supply, and the potentiometer was adjusted, while both the Vin and Vout side of the operational amplifier were connected to voltage probes, to determine the saturation point of the given circuit.
 
@@ -24,7 +24,7 @@ The voltage divider was driven with a positive voltage supply, and the potentiom
 
 #### Part 2:
 A moderate gain inverting amplifier circuit was constructed as follows: 
-![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_7138.jpg)_figure 2_
+![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_7137.jpg)_figure 2_
 
 The same steps as part 1 were used to determine the saturation point. 
 
