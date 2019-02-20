@@ -46,7 +46,7 @@ The same steps as part 1 were used to determine the saturation point.
 #### Part 2: 
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.46.12%20PM.png)
 #### Part 3: 
-
+![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.46.25%20PM.png)
 
 ### Test Results
 
