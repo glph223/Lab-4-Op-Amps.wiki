@@ -24,8 +24,7 @@ The voltage divider was driven with a positive voltage supply, and the potentiom
 
 #### Part 2:
 A moderate gain inverting amplifier circuit was constructed as follows: 
-(insert Circuit 2 picture here)
-_figure 2_
+![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_7138.jpg)_figure 2_
 
 The same steps as part 1 were used to determine the saturation point. 
 
