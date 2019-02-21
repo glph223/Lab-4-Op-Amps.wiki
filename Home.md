@@ -70,7 +70,11 @@ Part 3:
 ### Discussion
 
 Pictured below are the six total circuits analyzed for this lab. The bottom three operational amplifier circuits are the ones under consideration in Part 4. The bottom three circuits represent an integrating op-amp, a differentiating op-amp and a voltage follower op-amp.
+
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_1456.jpeg)
 
-**image for par 4 of different graph readings**
+Pictured below are the sketched input and output wave forms for the 100Hz sine, square and triangle waves for each of the three aforementioned op-amp circuits analyzed in Part 4. 
+
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_0089.jpg)
+
+As seen in the above image, both the integrating and differentiating circuits performed as expected. The integrating op amp takes the input signal, integrates it, and graphs a series of output values. The differentiating op amp takes the input signal, takes the derivative, and plots a series of output values. 
