@@ -78,3 +78,5 @@ Pictured below are the sketched input and output wave forms for the 100Hz sine, 
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_0089.jpg)
 
 As seen in the above image, both the integrating and differentiating circuits performed as expected. The integrating op amp takes the input signal, integrates it, and graphs a series of output values. The differentiating op amp takes the input signal, takes the derivative, and plots a series of output values. 
+
+Operational amplifier circuits have a limit with respect to maximum construct able closed loop gain. This gain is set by the resistor values in the circuit (R1 and R2). Therefore, the gain set by an op amp is entirely dependent in the resistor values chosen.  
