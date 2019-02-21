@@ -48,7 +48,7 @@ Drive the voltage divider (Vc) with the positive voltage supply.  By adjusting t
 Part 2 was the exact same process at Part 1 but for a moderate gain inverting op-amp. This time we only collected 15 total points because the saturation points were reached quickly with little movement of the resistor needed.
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.46.12%20PM.png)
 #### Part 3: 
-Part 3 was the exact same process at Part 1 and 2 but for a high gain inverting op-amp. This time we only collected 10 total points because the saturation point was reached very quickly and flattening out on the graph, with little movement of the resistor needed.
+Part 3 was the exact same process at Part 1 and 2 but for a high gain inverting op-amp. This time we only collected 10 total points because the saturation point was reached very quickly and maxed out Vout. This was done with little movement of the resistor needed.
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.46.25%20PM.png)
 
 ### Test Results
