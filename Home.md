@@ -80,3 +80,7 @@ Pictured below are the sketched input and output wave forms for the 100Hz sine, 
 As seen in the above image, both the integrating and differentiating circuits performed as expected. The integrating op amp takes the input signal, integrates it, and graphs a series of output values. The differentiating op amp takes the input signal, takes the derivative, and plots a series of output values. 
 
 Operational amplifier circuits have a limit with respect to maximum construct able closed loop gain. This gain is set by the resistor values in the circuit (R1 and R2). Therefore, the gain set by an op amp is entirely dependent in the resistor values chosen.  
+
+The unity gain and moderate gain LM741 op amps were symmetric with regards to the positive and negative voltage performance because the saturation points for those two circuits were further away from the minimum and maximum voltage outputs, whereas the high gain amplifier had a smaller window that included the minimum and maximum output voltage values and therefore a more sensitive saturation point and fewer values on either side of the saturation value to account for the symmetry between the positive and negative voltage sides. 
+
+Overall, each amplifier circuit did not exhibit any statistically significant deviation from the expected output gain. The unity gain with an expected gain of (62K/62k) = 1, produced an experimental gain value of roughly 
