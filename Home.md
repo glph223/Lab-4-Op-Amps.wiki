@@ -59,7 +59,7 @@ The same test was performed in Part s as Parts 1 and 2. The collected data was p
 ### Test Results
 Part 1:
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.39.23%20PM.png)
-
+This graph shows a comparison of Vin to Vout. 
 Part 2:
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.39.31%20PM.png)
 
