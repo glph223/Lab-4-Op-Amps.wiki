@@ -43,10 +43,17 @@ The same steps as part 1 were used to determine the saturation point.
 
 #### Part 1: 
 The voltage divider was driven with a positive voltage supply. Adjusting the potentiometer affected the input voltage to the op amp. Data of both Vout and Vin of the op amp was collected using voltage probes for various points from 0V to the saturation point of the amplifier. After these points were collected and the saturation point was reached, the supply on the potentiometer was switched to the negative voltage supply and the same tests were performed. A plot was made of Vout vs. Vin values for both the positive and negative inputs was made and is shown in the test results section.
+
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.45.43%20PM.png)
+
 #### Part 2: 
+The same test was performed in Part 2 as Part 1. The collected data was plotted in the test results section.
+
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.46.12%20PM.png)
+
 #### Part 3: 
+The same test was performed in Part s as Parts 1 and 2. The collected data was plotted in the test results section.
+
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.46.25%20PM.png)
 
 ### Test Results
