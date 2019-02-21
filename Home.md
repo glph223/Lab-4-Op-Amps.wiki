@@ -42,10 +42,13 @@ The same steps as part 1 were used to determine the saturation point.
 ### Test Procedure
 
 #### Part 1: 
+Drive the voltage divider (Vc) with the positive voltage supply.  By adjusting the trim pot to effect the input voltage. We then collect Vo vs. Vi data for various points as we swing the output from 0V through its saturation point.  Then switch the supply on the trim pot to the negative voltage supply and perform the same test. We got 14 points on each side for a total of 28 points to plot and collected our data in the table shown. Graph is under test results.
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.45.43%20PM.png)
 #### Part 2: 
+Part 2 was the exact same process at Part 1 but for a moderate gain inverting op-amp. This time we only collected 15 total points because the saturation points were reached quickly with little movement of the resistor needed.
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.46.12%20PM.png)
 #### Part 3: 
+Part 3 was the exact same process at Part 1 and 2 but for a high gain inverting op-amp. This time we only collected 10 total points because the saturation point was reached very quickly and flattening out on the graph, with little movement of the resistor needed.
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.46.25%20PM.png)
 
 ### Test Results
