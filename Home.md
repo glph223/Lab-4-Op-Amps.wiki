@@ -52,14 +52,16 @@ The same test was performed in Part 2 as Part 1. The collected data was plotted 
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.46.12%20PM.png)
 
 #### Part 3: 
-The same test was performed in Part s as Parts 1 and 2. The collected data was plotted in the test results section.
+The same test was performed in Part 3 as Parts 1 and 2. The collected data was plotted in the test results section.
 
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.46.25%20PM.png)
 
 ### Test Results
+These graphs show a comparison of Vin to Vout. First, the saturation points were determined. This was found by turning the potentiometer to the highest point where the Vin could increase but the Vout was constant. Once this was found the appropriate points above and below were found to show the relationship. This process was completed for all three parts. It can be seen in part 3 that the graph does not look like parts 1 and 2. This is due to the high gain value in the op-amp. 
+
 Part 1:
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.39.23%20PM.png)
-This graph shows a comparison of Vin to Vout. 
+
 Part 2:
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/Screen%20Shot%202019-02-20%20at%202.39.31%20PM.png)
 
