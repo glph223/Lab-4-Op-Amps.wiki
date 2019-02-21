@@ -67,5 +67,5 @@ Part 3:
 **image for part 4 breadboard**
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_1456.jpeg)
 
-**image for par 4 of different graph readings**
+**image for part 4 of different graph readings**
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_0089.jpg)
