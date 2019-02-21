@@ -69,7 +69,7 @@ Part 3:
 
 ### Discussion
 
-**image for part 4 breadboard**
+Pictured below are the six total circuits analyzed for this lab. The bottom three operational amplifier circuits are the ones under consideration in Part 4. The bottom three circuits represent an integrating op-amp, a differentiating op-amp and a voltage follower op-amp.
 ![](https://github.com/glph223/Lab-4-Op-Amps/blob/master/IMG_1456.jpeg)
 
 **image for par 4 of different graph readings**
